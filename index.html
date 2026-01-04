@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site en Bêta</title>
+    <style>
+        /* Styles globaux */
+        body {
+            font-family: 'Press Start 2P', cursive; /* Police de caractère Minecraft */
+            background-color: #1e1e1e; /* Fond sombre */
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Bannière Bêta */
+        .beta-banner {
+            background-color: #8e44ad; /* Bannière violet */
+            color: white;
+            padding: 10px 0;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); /* Ombre pour l'effet */
+        }
+
+        /* Section principale */
+        .content {
+            margin-top: 80px; /* Espace pour la bannière Bêta */
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #f39c12; /* Couleur jaune Minecraft */
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6); /* Ombre pour le titre */
+        }
+
+        p {
+            font-size: 1.5rem;
+            color: #ecf0f1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Ombre pour le texte */
+        }
+
+        .button {
+            background-color: #3498db;
+            color: white;
+            font-size: 1.2rem;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 30px;
+            display: inline-block;
+            transition: background-color 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Ombre pour le bouton */
+        }
+
+        .button:hover {
+            background-color: #2980b9;
+        }
+
+        .button:active {
+            transform: scale(0.98); /* Légère réduction du bouton lors du clic */
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+    </style>
+    <!-- Ajout de la police Minecraft -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Bannière Bêta -->
+    <div class="beta-banner">
+        🚧 Ce site est actuellement en Bêta ! 🚧
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="content">
+        <h1>Bienvenue sur notre site</h1>
+        <p>Nous sommes heureux de partager cette version préliminaire avec vous ! Certaines fonctionnalités peuvent encore être en développement, mais nous apprécions vos retours et votre patience.</p>
+        <a href="#" class="button">En savoir plus</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Paradox SMP. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
